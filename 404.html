@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Page not found — Hardik Nagar</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/style.css?v=2" />
+    <script>
+      // Set the theme before first paint so dark mode never flashes light.
+      (function () {
+        var saved;
+        try { saved = localStorage.getItem('hardik-theme'); } catch (e) {}
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.documentElement.classList.add('js');
+      })();
+    </script>
+    <link rel="stylesheet" href="/style.css?v=3" />
   </head>
   <body>
     <main class="section wrap">

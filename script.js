@@ -58,6 +58,12 @@ addEventListener('scroll', onScroll, { passive: true });
 addEventListener('resize', onScroll);
 onScroll();
 
+// Pause the moving banner
+const marquee = document.querySelector('.marquee');
+marquee.addEventListener('click', () => {
+  marquee.setAttribute('aria-pressed', String(marquee.getAttribute('aria-pressed') !== 'true'));
+});
+
 // Copy email
 const copyButton = document.querySelector('.copy-email');
 const copyStatus = document.querySelector('.copy-status');

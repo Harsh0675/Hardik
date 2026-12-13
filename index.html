@@ -10,7 +10,10 @@
     <meta property="og:url" content="https://hardiknagar.studio/" />
     <meta property="og:title" content="Hardik Nagar — Learning in public" />
     <meta property="og:description" content="A student portfolio: frontend development, visual design and notes along the way." />
-    <meta property="og:image" content="https://hardiknagar.studio/profile.jpg" />
+    <meta property="og:image" content="https://hardiknagar.studio/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hardik Nagar — Learning in public" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <script>
@@ -26,7 +29,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,600;1,700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -63,12 +66,12 @@
         </figure>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
+      <button class="marquee" type="button" aria-pressed="false" aria-label="Pause moving banner">
+        <span class="marquee-track" aria-hidden="true">
           <span>Build ✳ Learn ✳ Share ✳ Build ✳ Learn ✳ Share ✳&nbsp;</span>
           <span>Build ✳ Learn ✳ Share ✳ Build ✳ Learn ✳ Share ✳&nbsp;</span>
-        </div>
-      </div>
+        </span>
+      </button>
 
       <section class="section wrap" id="work" aria-labelledby="work-title">
         <header class="section-heading reveal">
@@ -155,6 +158,6 @@
       </section>
     </main>
 
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
   </body>
 </html>
