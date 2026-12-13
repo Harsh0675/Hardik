@@ -25,6 +25,10 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && mainNav.classList.contains('open')) { setMenu(false); menuToggle.focus(); }
 });
 
+document.addEventListener('click', (event) => {
+  if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) setMenu(false);
+});
+
 // Reveal on scroll
 if ('IntersectionObserver' in window) {
   const revealer = new IntersectionObserver((entries) => {
@@ -62,18 +66,6 @@ onScroll();
 const marquee = document.querySelector('.marquee');
 marquee.addEventListener('click', () => {
   marquee.setAttribute('aria-pressed', String(marquee.getAttribute('aria-pressed') !== 'true'));
-});
-
-// Copy email
-const copyButton = document.querySelector('.copy-email');
-const copyStatus = document.querySelector('.copy-status');
-copyButton.addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(copyButton.dataset.email);
-    copyStatus.textContent = 'Email address copied.';
-  } catch (e) {
-    copyStatus.textContent = 'Could not copy. Please select the address and copy it.';
-  }
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
